@@ -69,7 +69,10 @@ I run **RedSec (KOR)** as a personal team, building tools and doing hands-on off
     </td>
     <td width="160" align="center">
       <a href="https://www.stealien.com">
-        <img src="https://stealien.com/stealien.png" alt="Stealien" height="64" /><br />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/stealien-dark.svg" />
+          <img src="./assets/stealien-light.svg" alt="Stealien" width="146" />
+        </picture><br />
         <sub><b>Stealien</b></sub>
       </a>
     </td>
@@ -110,24 +113,24 @@ I run **RedSec (KOR)** as a personal team, building tools and doing hands-on off
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=KaiHT-Ladiant&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff4d4d&icon_color=ff4d4d&text_color=c9d1d9" />
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=KaiHT-Ladiant&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=b71c1c&icon_color=b71c1c&text_color=24292f" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=KaiHT-Ladiant&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4d4d&amp;icon_color=ff4d4d&amp;text_color=c9d1d9" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=KaiHT-Ladiant&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=b71c1c&amp;icon_color=b71c1c&amp;text_color=24292f" alt="GitHub stats" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=KaiHT-Ladiant&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff4d4d&text_color=c9d1d9" />
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KaiHT-Ladiant&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=b71c1c&text_color=b71c1c&text_color=24292f" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=KaiHT-Ladiant&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ff4d4d&amp;text_color=c9d1d9" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KaiHT-Ladiant&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=b71c1c&amp;text_color=24292f" alt="Top languages" />
 </picture>
 
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=KaiHT-Ladiant&theme=radical&hide_border=true&background=0D1117&ring=FF4D4D&fire=FF4D4D&currStreakLabel=FF4D4D" />
-  <img src="https://streak-stats.demolab.com/?user=KaiHT-Ladiant&theme=default&hide_border=true&background=FFFFFF&ring=B71C1C&fire=B71C1C&currStreakLabel=B71C1C" alt="GitHub streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=KaiHT-Ladiant&amp;theme=radical&amp;hide_border=true&amp;background=0D1117&amp;ring=FF4D4D&amp;fire=FF4D4D&amp;currStreakLabel=FF4D4D" />
+  <img src="https://streak-stats.demolab.com/?user=KaiHT-Ladiant&amp;theme=default&amp;hide_border=true&amp;background=FFFFFF&amp;ring=B71C1C&amp;fire=B71C1C&amp;currStreakLabel=B71C1C" alt="GitHub streak" />
 </picture>
 
 <br /><br />
 
-<sub>RedSec (KOR) · Offensive security toolkit & research</sub>
+<sub>RedSec (KOR) · Offensive security toolkit &amp; research</sub>
 
 </div>
